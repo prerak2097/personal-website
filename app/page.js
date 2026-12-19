@@ -38,10 +38,10 @@ export default function Home() {
         </div>
       </header>
 
-      <p className="mt-8 leading-relaxed">
-        Software engineer at Pinterest, part of ML Infrastructure.
-        Before that, four years at Amazon in the AGI org.
-      </p>
+      <div className="mt-8 text-sm text-neutral-600 leading-relaxed">
+        <p>Software engineer @ Pinterest · ML Infrastructure</p>
+        <p>Previously @ Amazon · AGI org · 4 years</p>
+      </div>
 
       <section className="mt-6 border-t border-neutral-300 pt-8">
         <h2 className="text-lg uppercase tracking-[0.2em]">Posts</h2>
