@@ -40,8 +40,7 @@ export default function Home() {
 
       <p className="mt-8 leading-relaxed">
         Software engineer at Pinterest, part of ML Infrastructure.
-        Before that, four years at Amazon in the AGI org, building
-        GenAI experiences.
+        Before that, four years at Amazon in the AGI org.
       </p>
 
       <section className="mt-12 border-t border-neutral-300 pt-8">
