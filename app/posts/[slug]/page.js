@@ -7,7 +7,18 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }) {
   const post = await getPost(params.slug);
-  return { title: post.title };
+  return {
+    title: post.title,
+    description: post.excerpt,
+    openGraph: {
+      title: post.title,
+      description: post.excerpt,
+      type: "article",
+      publishedTime: post.date,
+      authors: ["Prerak Patel"],
+      images: ["/images/profile-v4.jpg"],
+    },
+  };
 }
 
 export default async function PostPage({ params }) {

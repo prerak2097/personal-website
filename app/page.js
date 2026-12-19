@@ -39,7 +39,7 @@ export default function Home() {
       </header>
 
       <div className="mt-8 text-sm text-neutral-600 leading-relaxed">
-        <p>Software engineer @ Pinterest · ML Infrastructure</p>
+        <p>Software engineer @ Pinterest · ML Infrastructure · NYC</p>
         <p>Previously @ Amazon · AGI · 4 years</p>
       </div>
 
