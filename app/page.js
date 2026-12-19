@@ -40,7 +40,7 @@ export default function Home() {
 
       <div className="mt-8 text-sm text-neutral-600 leading-relaxed">
         <p>Software engineer @ Pinterest · ML Infrastructure</p>
-        <p>Previously @ Amazon · AGI org · 4 years</p>
+        <p>Previously @ Amazon · AGI · 4 years</p>
       </div>
 
       <section className="mt-6 border-t border-neutral-300 pt-8">
