@@ -38,6 +38,12 @@ export default function Home() {
         </div>
       </header>
 
+      <p className="mt-8 leading-relaxed">
+        Software engineer at Pinterest, part of ML Infrastructure.
+        Before that, four years at Amazon in the AGI org, building
+        GenAI experiences.
+      </p>
+
       <section className="mt-12 border-t border-neutral-300 pt-8">
         <h2 className="text-lg uppercase tracking-[0.2em]">Posts</h2>
         {posts.length === 0 ? (
