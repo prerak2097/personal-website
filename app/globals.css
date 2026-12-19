@@ -2,26 +2,38 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
+/* Rendered Markdown inside a post. */
+.post h2 {
+  @apply mt-10 mb-4 text-lg uppercase tracking-[0.2em];
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
-  }
+.post h3 {
+  @apply mt-8 mb-3 uppercase tracking-widest;
 }
-
-body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
+.post p {
+  @apply my-4 leading-relaxed;
+}
+.post ul,
+.post ol {
+  @apply my-4 pl-6 space-y-1;
+}
+.post ul {
+  @apply list-disc;
+}
+.post ol {
+  @apply list-decimal;
+}
+.post a {
+  @apply underline hover:bg-neutral-900 hover:text-white;
+}
+.post code {
+  @apply bg-neutral-100 px-1;
+}
+.post pre {
+  @apply my-6 overflow-x-auto border border-neutral-300 bg-neutral-50 p-4 text-sm;
+}
+.post pre code {
+  @apply bg-transparent p-0;
+}
+.post blockquote {
+  @apply my-6 border-l-2 border-neutral-400 pl-4 text-neutral-600;
 }

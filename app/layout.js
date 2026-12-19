@@ -1,7 +1,7 @@
-import { Inter } from 'next/font/google'
+import { Share_Tech_Mono } from 'next/font/google'
 import './globals.css'
 
-const inter = Inter({ subsets: ['latin'] })
+const shareTechMono = Share_Tech_Mono({ subsets: ['latin'], weight: '400' })
 
 export const metadata = {
   title: 'Prerak Patel',
@@ -11,7 +11,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={inter.className}>{children}</body>
+      <body className={shareTechMono.className}>{children}</body>
     </html>
   )
 }
