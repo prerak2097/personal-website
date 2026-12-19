@@ -43,7 +43,7 @@ export default function Home() {
         Before that, four years at Amazon in the AGI org.
       </p>
 
-      <section className="mt-12 border-t border-neutral-300 pt-8">
+      <section className="mt-6 border-t border-neutral-300 pt-8">
         <h2 className="text-lg uppercase tracking-[0.2em]">Posts</h2>
         {posts.length === 0 ? (
           <p className="mt-4 text-neutral-500">No posts yet.</p>
